@@ -51,7 +51,7 @@ void loop() {
     dispaly.print(score);
     display.dispaly();
 
-    // WAIT FOR REDTART BUTTON PRESS:--------
+   // WAIT FOR REDTART BUTTON PRESS:--------
     if (digitalRead(RST_BTN) == LOW) {
       delay(300); // debounce
       while (digitalRead(RST_BTN) == LOW); // wait for release
